@@ -4,5 +4,5 @@ Welcome to the donorable wiki!
 
 [Development Setup](https://github.com/louisroehrs/donorable/wiki/Development-Setup)
 
-[Security](https://github.com/louisroehrs/donorable/wiki/Security)
+[Security](https://github.com/hackerdojo/donorable/wiki/Security)
 
