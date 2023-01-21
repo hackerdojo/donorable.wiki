@@ -6,5 +6,5 @@ User information will be secured with the authorization uid from firebase.auth. 
 
 We will also need to have some data available publically. 
 - "organizations" .read
-- "campaignes"    .read
+- "campaigns"    .read
 
