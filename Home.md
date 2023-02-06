@@ -6,3 +6,6 @@ Welcome to the donorable wiki!
 
 [Security](https://github.com/hackerdojo/donorable/wiki/Security)
 
+[Data Model](https://github.com/hackerdojo/donorable/wiki/Data)
+
+
