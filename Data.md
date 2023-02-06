@@ -6,6 +6,10 @@ We have a few collections.
 
 [Campaigns](#Campaigns)
 
+This schema uses a collection for each type of object and links between objects are embedded in the objects.
+
+A different approach would be to put all objects in one collection keyed by UUID and call that collection 'nodes.'
+One other collection called 'edges' would contain a bucket of one-way links keyed by the source object and the type of link.  The value would be a timestamp and a destination link.  Graph traversal would then be from a node via the edges to other nodes.  All relations could be represented in a consistent, scalable, and shardable manner should we scale to petabytes.  In the short term, we would hit GCP a bit more often with our current, simple topology.  
 
 # Users
 
