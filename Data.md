@@ -15,7 +15,8 @@ Firebase Auth will give us a UID which we use as a key to the users collection i
 
 The schema for the users collection:
 
-id: String // Produced by Firebase Auth and saved by our app
+| Field | Type | Description |
+|id| String | Produced by Firebase Auth and saved by our app |
 email: String
 enteredLocation: String // user entered location
 favorites: String[]  // Array of organizationids favorited by the user
