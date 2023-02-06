@@ -33,17 +33,19 @@ User
 
 These are the fields for an organization.  We used existing data labels where provided from the data source to keep the model consistent.
 
-Organization
-( See JSON example below) Will provide proper description later.
 
-Example:
+Organization
++ See JSON example below from Guidestar Candid. Will provide proper description later.  We will extend this for our needs.
++ The first extension will be for campaigns.  Each organization will have a default campaign that will be setup to accept donations automatically.  Donations that go to an organization without having provided a selection for a campaign will go to the default campaign.  The idea is that if an organization decides to create separate campaigns, they will already be setup to distinguish the new ones from the default campaign.
+
+Example: (do we need all of these?)
 ````{
        "organization": {
-         "organization_id": "7578046",
-         "ein": "39-1731296",
-         "organization_name": "Candid",
-         "also_known_as": "Foundation Center, Guidestar",
-         "mission": "Get you the information to do good",
+         "organization_id": "7578046",  
+         "ein": "39-1731296",  
+         "organization_name": "Candid",  
+         "also_known_as": "Foundation Center, Guidestar",  
+         "mission": "Get you the information to do good",  
          "website_url": "candid.org",
          "logo_url": "candid.org",
          "profile_level": "Platinum",
