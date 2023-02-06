@@ -1,4 +1,4 @@
-````We have a few collections.
+We have a few collections.
 
 [Users](#Users)
 
