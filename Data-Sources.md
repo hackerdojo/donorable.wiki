@@ -14,5 +14,7 @@ We care about EIN, NAME, STREET,CITY,STATE,ZIP, STATUS, DEDUCTIBILITY, NTEE_CD, 
 For categorization, will need to map ACTIVITY codes (assigned for non-profits before 1995) to NTEE codes (for newer non-profits).  The goal of the mapping is to help users find non-profits they care about.
 
 
+We could use this as a start for scraping.  First we would filter this list to the SF Bay Area and to certain categories and STATUS == 1.  (Which?)
+
 
 
